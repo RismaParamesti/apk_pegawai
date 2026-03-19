@@ -1,0 +1,20 @@
+{
+  "short_name": "DashWind",
+  "name": "DashWind",
+  "icons": [
+    {
+      "src": "Desain tanpa judul (1).svg",
+      "type": "image/svg+xml",
+      "sizes": "192x192"
+    },
+    {
+      "src": "Desain tanpa judul (2).svg",
+      "type": "image/svg+xml",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#000000",
+  "background_color": "#ffffff"
+}
